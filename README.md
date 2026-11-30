@@ -146,6 +146,3 @@ See the `ui/` folder for screenshots of earnings, requests, bike browsing, ratin
 - The frontend currently reads and writes most data through Supabase (`frontend/src/lib/api.js`), while the FastAPI backend has its own SQLAlchemy models. Aligning the two is a planned next step.
 - `allow_origins=["*"]` is set for CORS in `backend/main.py`. Restrict it before any real deployment.
 
-## License
-
-Academic project for CSC445, IUB. Add a license here if you plan to publish it.
