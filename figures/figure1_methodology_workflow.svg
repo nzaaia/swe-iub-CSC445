@@ -16,243 +16,201 @@
   <text x="825" y="44" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">OurRide Research Methodology Workflow: From Context Scoping to Empirical Evaluation</text>
   <text x="825" y="64" text-anchor="middle" font-size="12" font-weight="500" fill="#64748B">A Design-Led, Requirements-Driven Approach Addressing Local Errand Mobility and UN Sustainable Development Goals</text>
 
-  <!-- PHASE 1 -->
+  <!-- Phase 1: Context Scoping -->
   <g transform="translate(30, 95)">
-    <rect width="295" height="735" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5" filter="url(#shadow)"/>
-    <rect x="10" y="10" width="275" height="38" rx="6" fill="#2563EB"/>
-    <text x="147" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 1: Context Scoping</text>
-    
-    <!-- Item 1.1 -->
-    <rect x="10" y="58" width="275" height="205" rx="6" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="68" width="160" height="22" rx="4" fill="#DBEAFE"/>
+    <rect width="290" height="735" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="10" y="10" width="270" height="38" rx="6" fill="#2563EB"/>
+    <text x="145" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 1: Context Scoping</text>
+    <rect x="10" y="58" width="270" height="205" rx="6" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="68" width="212" height="22" rx="4" fill="#DBEAFE"/>
     <text x="24" y="83" font-size="11" font-weight="700" fill="#1E40AF">1.1 Community Mobility Needs</text>
-    <text x="18" y="108" font-size="11" font-weight="600" fill="#1E293B">• Youth &amp; student demographic</text>
-    <text x="18" y="126" font-size="11" fill="#475569">  Targeting university / youth community</text>
-    <text x="18" y="142" font-size="11" fill="#475569">  in dense Dhaka suburban hubs</text>
-    <text x="18" y="164" font-size="11" font-weight="600" fill="#1E293B">• Public transit fragmentation</text>
-    <text x="18" y="182" font-size="11" fill="#475569">  High expense of formal ride-hailing;</text>
-    <text x="18" y="198" font-size="11" fill="#475569">  rickshaw unpredictability &amp; delays</text>
-    <text x="18" y="218" font-size="11" font-weight="600" fill="#1E293B">• Literature anchor: [1], [2]</text>
-
-    <!-- Item 1.2 -->
-    <rect x="10" y="275" width="275" height="220" rx="6" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="285" width="165" height="22" rx="4" fill="#DBEAFE"/>
-    <text x="24" y="300" font-size="11" font-weight="700" fill="#1E40AF">1.2 Errand-Running Mobility</text>
-    <text x="18" y="325" font-size="11" font-weight="600" fill="#1E293B">• The Short-Hop Transit Trap</text>
-    <text x="18" y="343" font-size="11" fill="#475569">  Cumulative cost burden of repeated</text>
-    <text x="18" y="359" font-size="11" fill="#475569">  rickshaw hailing for grocery/banking</text>
-    <text x="18" y="381" font-size="11" font-weight="600" fill="#1E293B">• Failure of Corporate E-Scooters</text>
-    <text x="18" y="399" font-size="11" fill="#475569">  Dockless e-scooters (SKOOT) failed:</text>
-    <text x="18" y="415" font-size="11" fill="#475569">  fragile plastic build, main road bans,</text>
-    <text x="18" y="431" font-size="11" fill="#475569">  and surge pricing (2–4 BDT/min)</text>
-    <text x="18" y="453" font-size="11" font-weight="600" fill="#1E293B">• Empirical grounding: P2 findings</text>
-
-    <!-- Item 1.3 -->
-    <rect x="10" y="507" width="275" height="215" rx="6" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="517" width="170" height="22" rx="4" fill="#DBEAFE"/>
-    <text x="24" y="532" font-size="11" font-weight="700" fill="#1E40AF">1.3 Idle-Capacity Opportunity</text>
-    <text x="18" y="557" font-size="11" font-weight="600" fill="#1E293B">• Asset Underutilization</text>
-    <text x="18" y="575" font-size="11" fill="#475569">  Privately owned two-wheelers sit</text>
-    <text x="18" y="591" font-size="11" fill="#475569">  idle 4–6 hours daily during classes/work</text>
-    <text x="18" y="613" font-size="11" font-weight="600" fill="#1E293B">• Sharing Economy Framing [3]</text>
-    <text x="18" y="631" font-size="11" fill="#475569">  Unlocking physical idle capacity as</text>
-    <text x="18" y="647" font-size="11" fill="#475569">  shared community resources</text>
-    <text x="18" y="669" font-size="11" font-weight="600" fill="#1E293B">• Sustainable HCI &amp; SDGs [4]</text>
-    <text x="18" y="687" font-size="11" fill="#475569">  Decent work (8), Transit (11), Use (12)</text>
+    <text x="18" y="106" font-size="10.8" font-weight="600" fill="#1E293B">• Youth &amp; student demographic</text>
+    <text x="18" y="124" font-size="10.8" fill="#475569">  Targeting urban youth communities</text>
+    <text x="18" y="142" font-size="10.8" fill="#475569">  in dense Dhaka suburban hubs</text>
+    <text x="18" y="160" font-size="10.8" font-weight="600" fill="#1E293B">• Public transit fragmentation</text>
+    <text x="18" y="178" font-size="10.8" fill="#475569">  High expense of formal ride-hailing;</text>
+    <text x="18" y="196" font-size="10.8" fill="#475569">  rickshaw unpredictability &amp; delays</text>
+    <text x="18" y="214" font-size="10.8" font-weight="600" fill="#1E293B">• Literature anchor: [1], [2]</text>
+    <rect x="10" y="273" width="270" height="220" rx="6" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="283" width="205" height="22" rx="4" fill="#DBEAFE"/>
+    <text x="24" y="298" font-size="11" font-weight="700" fill="#1E40AF">1.2 Errand-Running Mobility</text>
+    <text x="18" y="321" font-size="10.8" font-weight="600" fill="#1E293B">• The Short-Hop Transit Trap</text>
+    <text x="18" y="339" font-size="10.8" fill="#475569">  Cumulative cost burden of repeated</text>
+    <text x="18" y="357" font-size="10.8" fill="#475569">  rickshaw hailing for errands (P2)</text>
+    <text x="18" y="375" font-size="10.8" font-weight="600" fill="#1E293B">• Failure of Corporate E-Scooters</text>
+    <text x="18" y="393" font-size="10.8" fill="#475569">  Dockless e-scooters (SKOOT) failed:</text>
+    <text x="18" y="411" font-size="10.8" fill="#475569">  fragile build, main road bans,</text>
+    <text x="18" y="429" font-size="10.8" fill="#475569">  and surge pricing (2-4 BDT/min)</text>
+    <text x="18" y="447" font-size="10.8" font-weight="600" fill="#1E293B">• Empirical grounding: P2 findings</text>
+    <rect x="10" y="503" width="270" height="215" rx="6" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="513" width="219" height="22" rx="4" fill="#DBEAFE"/>
+    <text x="24" y="528" font-size="11" font-weight="700" fill="#1E40AF">1.3 Idle-Capacity Opportunity</text>
+    <text x="18" y="551" font-size="10.8" font-weight="600" fill="#1E293B">• Asset Underutilization</text>
+    <text x="18" y="569" font-size="10.8" fill="#475569">  Privately owned two-wheelers sit</text>
+    <text x="18" y="587" font-size="10.8" fill="#475569">  idle 4-6 hours daily during study/work</text>
+    <text x="18" y="605" font-size="10.8" font-weight="600" fill="#1E293B">• Sharing Economy Framing [3]</text>
+    <text x="18" y="623" font-size="10.8" fill="#475569">  Unlocking physical idle capacity as</text>
+    <text x="18" y="641" font-size="10.8" fill="#475569">  shared community resources</text>
+    <text x="18" y="659" font-size="10.8" font-weight="600" fill="#1E293B">• Sustainable HCI &amp; SDGs [4]</text>
+    <text x="18" y="677" font-size="10.8" fill="#475569">  Work (8.3), Transit (11.2), Use (12.2)</text>
   </g>
+  <line x1="320" y1="462" x2="345" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
 
-  <!-- Arrow P1 -> P2 -->
-  <line x1="325" y1="462" x2="350" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
-
-  <!-- PHASE 2 -->
-  <g transform="translate(355, 95)">
+  <!-- Phase 2: Requirements Spec -->
+  <g transform="translate(350, 95)">
     <rect width="295" height="735" rx="8" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1.5" filter="url(#shadow)"/>
     <rect x="10" y="10" width="275" height="38" rx="6" fill="#4F46E5"/>
     <text x="147" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 2: Requirements Spec</text>
-
-    <!-- Item 2.1 -->
     <rect x="10" y="58" width="275" height="205" rx="6" fill="#FFFFFF" stroke="#E0E7FF" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="68" width="170" height="22" rx="4" fill="#E0E7FF"/>
+    <rect x="18" y="68" width="191" height="22" rx="4" fill="#E0E7FF"/>
     <text x="24" y="83" font-size="11" font-weight="700" fill="#3730A3">2.1 Engineering Framework</text>
-    <text x="18" y="108" font-size="11" font-weight="600" fill="#1E293B">• IEEE Std 830 Specification</text>
-    <text x="18" y="126" font-size="11" fill="#475569">  Systematic software requirements</text>
-    <text x="18" y="142" font-size="11" fill="#475569">  specifications for multi-actor platform</text>
-    <text x="18" y="164" font-size="11" font-weight="600" fill="#1E293B">• Tri-Party Marketplace</text>
-    <text x="18" y="182" font-size="11" fill="#475569">  Formal requirements covering Owners,</text>
-    <text x="18" y="198" font-size="11" fill="#475569">  Hourly Renters, and Hop Passengers</text>
-    <text x="18" y="218" font-size="11" font-weight="600" fill="#1E293B">• Methodological anchor: [5]</text>
-
-    <!-- Item 2.2 -->
-    <rect x="10" y="275" width="275" height="220" rx="6" fill="#FFFFFF" stroke="#E0E7FF" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="285" width="180" height="22" rx="4" fill="#E0E7FF"/>
-    <text x="24" y="300" font-size="11" font-weight="700" fill="#3730A3">2.2 Stakeholder Requirements</text>
-    <text x="18" y="325" font-size="11" font-weight="600" fill="#1E293B">• Vehicle Owners (P1, P4)</text>
-    <text x="18" y="343" font-size="11" fill="#475569">  Theft anxiety mitigation, security deposit,</text>
-    <text x="18" y="359" font-size="11" fill="#475569">  driving license verification, live tracking</text>
-    <text x="18" y="381" font-size="11" font-weight="600" fill="#1E293B">• Hourly Renters (P2)</text>
-    <text x="18" y="399" font-size="11" fill="#475569">  Affordable rates, sturdy vehicle for goods,</text>
-    <text x="18" y="415" font-size="11" fill="#475569">  optional passenger ride-chaining income</text>
-    <text x="18" y="437" font-size="11" font-weight="600" fill="#1E293B">• Hop Passengers (P3)</text>
-    <text x="18" y="455" font-size="11" fill="#475569">  Trusted peer riders, fair negotiable fare</text>
-
-    <!-- Item 2.3 -->
-    <rect x="10" y="507" width="275" height="215" rx="6" fill="#FFFFFF" stroke="#E0E7FF" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="517" width="165" height="22" rx="4" fill="#E0E7FF"/>
-    <text x="24" y="532" font-size="11" font-weight="700" fill="#3730A3">2.3 Tension Identification</text>
-    <text x="18" y="557" font-size="11" font-weight="600" fill="#1E293B">• Asset Protection vs Surveillance</text>
-    <text x="18" y="575" font-size="11" fill="#475569">  Owners demand tracking; renters fear</text>
-    <text x="18" y="591" font-size="11" fill="#475569">  invasive off-trip location tracking</text>
-    <text x="18" y="613" font-size="11" font-weight="600" fill="#1E293B">• Trip Chaining Heterogeneity</text>
-    <text x="18" y="631" font-size="11" fill="#475569">  P2 embraces passenger rides ("great deal");</text>
-    <text x="18" y="647" font-size="11" fill="#475569">  P3 strictly refuses ("safety first")</text>
-    <text x="18" y="669" font-size="11" font-weight="600" fill="#1E293B">• Design Resolution: Elective Rides</text>
-    <text x="18" y="687" font-size="11" fill="#475569">  Trip chaining must be strictly elective</text>
+    <text x="18" y="106" font-size="10.8" font-weight="600" fill="#1E293B">• IEEE Std 830 Specification</text>
+    <text x="18" y="124" font-size="10.8" fill="#475569">  Systematic software requirements</text>
+    <text x="18" y="142" font-size="10.8" fill="#475569">  specification for multi-actor platform</text>
+    <text x="18" y="160" font-size="10.8" font-weight="600" fill="#1E293B">• Tri-Party Marketplace</text>
+    <text x="18" y="178" font-size="10.8" fill="#475569">  Formal requirements covering Owners,</text>
+    <text x="18" y="196" font-size="10.8" fill="#475569">  Hourly Renters, and Hop Passengers</text>
+    <text x="18" y="214" font-size="10.8" font-weight="600" fill="#1E293B">• Methodological anchor: [5]</text>
+    <rect x="10" y="273" width="275" height="220" rx="6" fill="#FFFFFF" stroke="#E0E7FF" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="283" width="212" height="22" rx="4" fill="#E0E7FF"/>
+    <text x="24" y="298" font-size="11" font-weight="700" fill="#3730A3">2.2 Stakeholder Requirements</text>
+    <text x="18" y="321" font-size="10.8" font-weight="600" fill="#1E293B">• Owner P1: Asset Security</text>
+    <text x="18" y="339" font-size="10.2" fill="#475569">  Theft/insurance worry, deposit, license, GPS</text>
+    <text x="18" y="357" font-size="10.8" font-weight="600" fill="#1E293B">• Owner P4: Governance &amp; Supply</text>
+    <text x="18" y="375" font-size="10.2" fill="#475569">  Regulatory checklist, accountability, peak overlap</text>
+    <text x="18" y="393" font-size="10.8" font-weight="600" fill="#1E293B">• Renter (P2) &amp; Passenger (P3)</text>
+    <text x="18" y="411" font-size="10.2" fill="#475569">  Affordable errands (P2); trusted peers (P3)</text>
+    <rect x="10" y="503" width="275" height="215" rx="6" fill="#FFFFFF" stroke="#E0E7FF" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="513" width="198" height="22" rx="4" fill="#E0E7FF"/>
+    <text x="24" y="528" font-size="11" font-weight="700" fill="#3730A3">2.3 Tension Identification</text>
+    <text x="18" y="551" font-size="10.8" font-weight="600" fill="#1E293B">• Asset Protection vs Surveillance</text>
+    <text x="18" y="569" font-size="10.8" fill="#475569">  Owners demand tracking; renters fear</text>
+    <text x="18" y="587" font-size="10.8" fill="#475569">  invasive off-trip location tracking</text>
+    <text x="18" y="605" font-size="10.8" font-weight="600" fill="#1E293B">• Trip Chaining Heterogeneity</text>
+    <text x="18" y="623" font-size="10.2" fill="#475569">  P2 embraces passenger rides ("great deal");</text>
+    <text x="18" y="641" font-size="10.8" fill="#475569">  P3 strictly refuses ("safety first")</text>
+    <text x="18" y="659" font-size="10.8" font-weight="600" fill="#1E293B">• Design Resolution: Elective Rides</text>
+    <text x="18" y="677" font-size="10.8" fill="#475569">  Trip chaining must be strictly elective</text>
   </g>
+  <line x1="645" y1="462" x2="670" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
 
-  <!-- Arrow P2 -> P3 -->
-  <line x1="650" y1="462" x2="675" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
-
-  <!-- PHASE 3 -->
-  <g transform="translate(680, 95)">
-    <rect width="320" height="735" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5" filter="url(#shadow)"/>
-    <rect x="10" y="10" width="300" height="38" rx="6" fill="#059669"/>
-    <text x="160" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 3: Sustainability Mechanisms</text>
-
-    <!-- M1 -->
-    <rect x="10" y="58" width="300" height="145" rx="6" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="68" width="180" height="22" rx="4" fill="#D1FAE5"/>
+  <!-- Phase 3: Sustainability Mechanisms -->
+  <g transform="translate(675, 95)">
+    <rect width="315" height="735" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="10" y="10" width="295" height="38" rx="6" fill="#059669"/>
+    <text x="157" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 3: Sustainability Mechanisms</text>
+    <rect x="10" y="58" width="295" height="145" rx="6" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="68" width="177" height="22" rx="4" fill="#D1FAE5"/>
     <text x="24" y="83" font-size="11" font-weight="700" fill="#065F46">M1: Idle-Window Listing</text>
-    <text x="18" y="106" font-size="11" fill="#475569">• Weekly recurring availability schedules</text>
-    <text x="18" y="124" font-size="11" fill="#475569">• Synchronized to class / study hours [3]</text>
-    <text x="18" y="142" font-size="11" fill="#475569">• Multiplies utility per vehicle (SDG 12.2)</text>
-    <text x="18" y="160" font-size="11" font-weight="600" fill="#047857">Outcome: Reduces community vehicle demand</text>
-
-    <!-- M2 -->
-    <rect x="10" y="213" width="300" height="145" rx="6" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="223" width="170" height="22" rx="4" fill="#D1FAE5"/>
+    <text x="18" y="106" font-size="10.8" fill="#475569">• Weekly recurring availability schedules</text>
+    <text x="18" y="124" font-size="10.8" fill="#475569">• Synchronized to study/work hours [3]</text>
+    <text x="18" y="142" font-size="10.2" fill="#475569">• Multiplies utility per vehicle (SDG 12.2)</text>
+    <text x="18" y="160" font-size="10.8" font-weight="600" fill="#047857">Outcome: Reduces community vehicle demand</text>
+    <rect x="10" y="213" width="295" height="145" rx="6" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="223" width="177" height="22" rx="4" fill="#D1FAE5"/>
     <text x="24" y="238" font-size="11" font-weight="700" fill="#065F46">M2: Transparent Pricing</text>
-    <text x="18" y="261" font-size="11" fill="#475569">• Base hourly rental rate + separate wear fee</text>
-    <text x="18" y="279" font-size="11" fill="#475569">• Makes vehicle depreciation explicit [6]</text>
-    <text x="18" y="297" font-size="11" fill="#475569">• Commission-free peer financial returns</text>
-    <text x="18" y="315" font-size="11" font-weight="600" fill="#047857">Outcome: Fair, sustained peer earnings (SDG 8.3)</text>
-
-    <!-- M3 -->
-    <rect x="10" y="368" width="300" height="150" rx="6" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="378" width="180" height="22" rx="4" fill="#D1FAE5"/>
+    <text x="18" y="261" font-size="10.2" fill="#475569">• Base hourly rental rate + wear-and-tear fee</text>
+    <text x="18" y="279" font-size="10.8" fill="#475569">• Makes vehicle depreciation explicit [6]</text>
+    <text x="18" y="297" font-size="10.8" fill="#475569">• Commission-free peer financial returns</text>
+    <text x="18" y="315" font-size="10.8" font-weight="600" fill="#047857">Outcome: Fair peer earnings (SDG 8.3)</text>
+    <rect x="10" y="368" width="295" height="150" rx="6" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="378" width="198" height="22" rx="4" fill="#D1FAE5"/>
     <text x="24" y="393" font-size="11" font-weight="700" fill="#065F46">M3: Elective Trip Chaining</text>
-    <text x="18" y="416" font-size="11" fill="#475569">• Renters accept / counter passenger hops [7]</text>
-    <text x="18" y="434" font-size="11" fill="#475569">• Subsidizes rental expense for errand-runners</text>
-    <text x="18" y="452" font-size="11" fill="#475569">• Strictly elective to respect risk tolerances</text>
-    <text x="18" y="470" font-size="11" font-weight="600" fill="#047857">Outcome: Higher occupancy &amp; micro-income (SDG 8, 11)</text>
-
-    <!-- M4 -->
-    <rect x="10" y="528" width="300" height="194" rx="6" fill="#FFFFFF" stroke="#10B981" stroke-width="1.8" filter="url(#shadow)"/>
-    <rect x="18" y="538" width="250" height="22" rx="4" fill="#10B981"/>
+    <text x="18" y="416" font-size="10.2" fill="#475569">• Renters accept/counter passenger hops [7]</text>
+    <text x="18" y="434" font-size="10.2" fill="#475569">• Subsidizes rental expense for errand-runners</text>
+    <text x="18" y="452" font-size="10.2" fill="#475569">• Strictly elective to respect risk tolerances</text>
+    <text x="18" y="470" font-size="10.2" font-weight="600" fill="#047857">Outcome: Higher occupancy &amp; income (SDG 8, 11)</text>
+    <rect x="10" y="528" width="295" height="194" rx="6" fill="#FFFFFF" stroke="#10B981" stroke-width="1.8" filter="url(#shadow)"/>
+    <rect x="18" y="538" width="261" height="22" rx="4" fill="#10B981"/>
     <text x="24" y="553" font-size="11" font-weight="700" fill="#FFFFFF">M4: Session-Scoped GPS &amp; Geofencing</text>
-    <text x="18" y="576" font-size="11" font-weight="600" fill="#065F46">• Active GPS strictly during rental session</text>
-    <text x="18" y="594" font-size="11" fill="#475569">• Supabase Realtime WebSocket broadcast</text>
-    <text x="18" y="612" font-size="11" fill="#475569">• 10 km geofence boundary &amp; audio breach alarm</text>
-    <text x="18" y="630" font-size="11" font-weight="600" fill="#065F46">• ZERO pre-trip or post-trip surveillance</text>
-    <text x="18" y="648" font-size="11" fill="#475569">• Mandatory pre/post photo-video baseline</text>
-    <text x="18" y="666" font-size="11" font-weight="700" fill="#047857">Outcome: Asset protection + Renter privacy (SDG 10, 11)</text>
+    <text x="18" y="576" font-size="10.2" font-weight="600" fill="#065F46">• Active GPS strictly during rental session</text>
+    <text x="18" y="594" font-size="10.8" fill="#475569">• Supabase Realtime WebSocket broadcast</text>
+    <text x="18" y="612" font-size="10.2" fill="#475569">• 10 km geofence boundary &amp; audio breach alarm</text>
+    <text x="18" y="630" font-size="10.8" font-weight="600" fill="#065F46">• ZERO pre-trip or post-trip surveillance</text>
+    <text x="18" y="648" font-size="10.8" fill="#475569">• Mandatory pre/post photo-video baseline</text>
+    <text x="18" y="666" font-size="10.2" font-weight="600" fill="#047857">Outcome: Asset security + privacy (SDG 10, 11)</text>
   </g>
+  <line x1="990" y1="462" x2="1015" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
 
-  <!-- Arrow P3 -> P4 -->
-  <line x1="1000" y1="462" x2="1025" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
-
-  <!-- PHASE 4 -->
-  <g transform="translate(1030, 95)">
-    <rect width="285" height="735" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5" filter="url(#shadow)"/>
-    <rect x="10" y="10" width="265" height="38" rx="6" fill="#D97706"/>
-    <text x="142" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 4: Prototype Iterations</text>
-
-    <!-- Item 4.1 -->
-    <rect x="10" y="58" width="265" height="195" rx="6" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="68" width="165" height="22" rx="4" fill="#FEF3C7"/>
+  <!-- Phase 4: Prototype Iterations -->
+  <g transform="translate(1020, 95)">
+    <rect width="280" height="735" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="10" y="10" width="260" height="38" rx="6" fill="#D97706"/>
+    <text x="140" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 4: Prototype Iterations</text>
+    <rect x="10" y="58" width="260" height="195" rx="6" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="68" width="205" height="22" rx="4" fill="#FEF3C7"/>
     <text x="24" y="83" font-size="11" font-weight="700" fill="#92400E">4.1 Research through Design</text>
-    <text x="18" y="108" font-size="11" font-weight="600" fill="#1E293B">• Full-Stack PWA Architecture</text>
-    <text x="18" y="126" font-size="11" fill="#475569">  React 18 frontend + FastAPI backend</text>
-    <text x="18" y="142" font-size="11" fill="#475569">  + SQLite / Supabase database</text>
-    <text x="18" y="164" font-size="11" font-weight="600" fill="#1E293B">• Realtime WebSocket Layer</text>
-    <text x="18" y="182" font-size="11" fill="#475569">  Supabase Realtime for live tracking</text>
-    <text x="18" y="198" font-size="11" fill="#475569">  and booking event synchronization</text>
-
-    <!-- Item 4.2 -->
-    <rect x="10" y="263" width="265" height="235" rx="6" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="273" width="170" height="22" rx="4" fill="#FEF3C7"/>
+    <text x="18" y="106" font-size="10.8" font-weight="600" fill="#1E293B">• Full-Stack PWA Architecture</text>
+    <text x="18" y="124" font-size="10.8" fill="#475569">  React 18 frontend + FastAPI backend</text>
+    <text x="18" y="142" font-size="10.8" fill="#475569">  + SQLite / Supabase database</text>
+    <text x="18" y="160" font-size="10.8" font-weight="600" fill="#1E293B">• Realtime WebSocket Layer</text>
+    <text x="18" y="178" font-size="10.8" fill="#475569">  Supabase Realtime for live tracking</text>
+    <text x="18" y="196" font-size="10.8" fill="#475569">  and booking event synchronization</text>
+    <rect x="10" y="263" width="260" height="235" rx="6" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="273" width="226" height="22" rx="4" fill="#FEF3C7"/>
     <text x="24" y="288" font-size="11" font-weight="700" fill="#92400E">4.2 Prototype Screens (Fig. 2)</text>
-    <text x="18" y="313" font-size="11" font-weight="600" fill="#1E293B">• (a) Owner Dashboard</text>
-    <text x="18" y="329" font-size="11" fill="#475569">  Schedules, listings, booking approvals</text>
-    <text x="18" y="347" font-size="11" font-weight="600" fill="#1E293B">• (b) Renter Dashboard</text>
-    <text x="18" y="363" font-size="11" fill="#475569">  Vehicle search, hourly booking, errands</text>
-    <text x="18" y="381" font-size="11" font-weight="600" fill="#1E293B">• (c) Passenger Confirmed Ride</text>
-    <text x="18" y="397" font-size="11" fill="#475569">  Negotiated fare &amp; verified peer identity</text>
-    <text x="18" y="415" font-size="11" font-weight="600" fill="#1E293B">• (d) Booking-Scoped Chat</text>
-    <text x="18" y="431" font-size="11" fill="#475569">  Credential privacy warning banner</text>
-    <text x="18" y="449" font-size="11" font-weight="600" fill="#1E293B">• (e) Realtime Tracker Map</text>
-    <text x="18" y="465" font-size="11" fill="#475569">  Leaflet radius map &amp; geofence alert</text>
-
-    <!-- Item 4.3 -->
-    <rect x="10" y="508" width="265" height="214" rx="6" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="518" width="165" height="22" rx="4" fill="#FEF3C7"/>
+    <text x="18" y="311" font-size="10.8" font-weight="600" fill="#1E293B">• (a) Owner Dashboard</text>
+    <text x="18" y="327" font-size="10.8" fill="#475569">  Schedules, listings, booking approvals</text>
+    <text x="18" y="343" font-size="10.8" font-weight="600" fill="#1E293B">• (b) Renter Dashboard</text>
+    <text x="18" y="359" font-size="10.8" fill="#475569">  Vehicle search, hourly booking, errands</text>
+    <text x="18" y="375" font-size="10.8" font-weight="600" fill="#1E293B">• (c) Passenger Confirmed Ride</text>
+    <text x="18" y="391" font-size="10.8" fill="#475569">  Negotiated fare &amp; verified peer identity</text>
+    <text x="18" y="407" font-size="10.8" font-weight="600" fill="#1E293B">• (d) Booking-Scoped Chat</text>
+    <text x="18" y="423" font-size="10.8" fill="#475569">  Credential privacy warning banner</text>
+    <text x="18" y="439" font-size="10.8" font-weight="600" fill="#1E293B">• (e) Realtime Tracker Map</text>
+    <text x="18" y="455" font-size="10.8" fill="#475569">  Leaflet radius map &amp; geofence alert</text>
+    <rect x="10" y="508" width="260" height="214" rx="6" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="518" width="205" height="22" rx="4" fill="#FEF3C7"/>
     <text x="24" y="533" font-size="11" font-weight="700" fill="#92400E">4.3 Security Implementation</text>
-    <text x="18" y="558" font-size="11" font-weight="600" fill="#1E293B">• Driver License Verification</text>
-    <text x="18" y="576" font-size="11" fill="#475569">  Mandatory legal vetting before rental</text>
-    <text x="18" y="598" font-size="11" font-weight="600" fill="#1E293B">• Pre/Post Condition Media</text>
-    <text x="18" y="616" font-size="11" fill="#475569">  Eliminates disputes over damage</text>
-    <text x="18" y="638" font-size="11" font-weight="600" fill="#1E293B">• Web Audio API Alarm</text>
-    <text x="18" y="656" font-size="11" fill="#475569">  Immediate audible notification upon</text>
-    <text x="18" y="672" font-size="11" fill="#475569">  geofence perimeter breach</text>
+    <text x="18" y="556" font-size="10.8" font-weight="600" fill="#1E293B">• Driver License Verification</text>
+    <text x="18" y="574" font-size="10.8" fill="#475569">  Mandatory legal vetting before rental</text>
+    <text x="18" y="592" font-size="10.8" font-weight="600" fill="#1E293B">• Pre/Post Condition Media</text>
+    <text x="18" y="610" font-size="10.8" fill="#475569">  Eliminates disputes over damage</text>
+    <text x="18" y="628" font-size="10.8" font-weight="600" fill="#1E293B">• Web Audio API Alarm</text>
+    <text x="18" y="646" font-size="10.8" fill="#475569">  Immediate audible notification upon</text>
+    <text x="18" y="664" font-size="10.8" fill="#475569">  geofence perimeter breach</text>
   </g>
+  <line x1="1300" y1="462" x2="1325" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
 
-  <!-- Arrow P4 -> P5 -->
-  <line x1="1315" y1="462" x2="1340" y2="462" stroke="#2563EB" stroke-width="3" marker-end="url(#arrow)"/>
-
-  <!-- PHASE 5 -->
-  <g transform="translate(1345, 95)">
-    <rect width="275" height="735" rx="8" fill="#FAF5FF" stroke="#DDD6FE" stroke-width="1.5" filter="url(#shadow)"/>
-    <rect x="10" y="10" width="255" height="38" rx="6" fill="#7C3AED"/>
-    <text x="137" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 5: Empirical Evaluation</text>
-
-    <!-- Item 5.1 -->
-    <rect x="10" y="58" width="255" height="195" rx="6" fill="#FFFFFF" stroke="#EDE9FE" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="68" width="160" height="22" rx="4" fill="#EDE9FE"/>
+  <!-- Phase 5: Empirical Evaluation -->
+  <g transform="translate(1330, 95)">
+    <rect width="290" height="735" rx="8" fill="#FAF5FF" stroke="#DDD6FE" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="10" y="10" width="270" height="38" rx="6" fill="#7C3AED"/>
+    <text x="145" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Phase 5: Empirical Evaluation</text>
+    <rect x="10" y="58" width="270" height="195" rx="6" fill="#FFFFFF" stroke="#EDE9FE" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="68" width="163" height="22" rx="4" fill="#EDE9FE"/>
     <text x="24" y="83" font-size="11" font-weight="700" fill="#5B21B6">5.1 Qualitative Study</text>
-    <text x="18" y="108" font-size="11" font-weight="600" fill="#1E293B">• Formative Interviews (P1–P4)</text>
-    <text x="18" y="126" font-size="11" fill="#475569">  In-depth contextual inquiries with</text>
-    <text x="18" y="142" font-size="11" fill="#475569">  owners, renters, and passengers</text>
-    <text x="18" y="164" font-size="11" font-weight="600" fill="#1E293B">• Thematic Analysis</text>
-    <text x="18" y="182" font-size="11" fill="#475569">  Empirical stakeholder tension</text>
-    <text x="18" y="198" font-size="11" fill="#475569">  and behavioral validation</text>
-
-    <!-- Item 5.2 -->
-    <rect x="10" y="263" width="255" height="235" rx="6" fill="#FFFFFF" stroke="#EDE9FE" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="273" width="155" height="22" rx="4" fill="#EDE9FE"/>
+    <text x="18" y="106" font-size="10.8" font-weight="600" fill="#1E293B">• Formative Interviews (P1-P4)</text>
+    <text x="18" y="124" font-size="10.8" fill="#475569">  In-depth contextual inquiries with</text>
+    <text x="18" y="142" font-size="10.8" fill="#475569">  owners, renters, and passengers</text>
+    <text x="18" y="160" font-size="10.8" font-weight="600" fill="#1E293B">• Thematic Analysis</text>
+    <text x="18" y="178" font-size="10.8" fill="#475569">  Empirical stakeholder tension</text>
+    <text x="18" y="196" font-size="10.8" fill="#475569">  and behavioral validation</text>
+    <rect x="10" y="263" width="270" height="235" rx="6" fill="#FFFFFF" stroke="#EDE9FE" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="273" width="170" height="22" rx="4" fill="#EDE9FE"/>
     <text x="24" y="288" font-size="11" font-weight="700" fill="#5B21B6">5.2 Empirical Findings</text>
-    <text x="18" y="313" font-size="11" font-weight="600" fill="#1E293B">• P1, P4 (Owners):</text>
-    <text x="18" y="329" font-size="11" fill="#475569">  Live GPS, license &amp; deposit mandatory</text>
-    <text x="18" y="347" font-size="11" font-weight="600" fill="#1E293B">• P2 (Renter):</text>
-    <text x="18" y="363" font-size="11" fill="#475569">  Rickshaw cost fatigue; SKOOT failure;</text>
-    <text x="18" y="379" font-size="11" fill="#475569">  trip-chaining seen as a "great deal"</text>
-    <text x="18" y="397" font-size="11" font-weight="600" fill="#1E293B">• P3 (Passenger):</text>
-    <text x="18" y="413" font-size="11" fill="#475569">  Rejection of commercial reckless riders;</text>
-    <text x="18" y="429" font-size="11" fill="#475569">  refusal to carry others ("safety first")</text>
-
-    <!-- Item 5.3 -->
-    <rect x="10" y="508" width="255" height="214" rx="6" fill="#FFFFFF" stroke="#EDE9FE" stroke-width="1" filter="url(#shadow)"/>
-    <rect x="18" y="518" width="150" height="22" rx="4" fill="#EDE9FE"/>
+    <text x="18" y="311" font-size="10.8" font-weight="600" fill="#1E293B">• P1 (Owner):</text>
+    <text x="18" y="329" font-size="10.2" fill="#475569">  Theft/insurance worry; GPS, license &amp; deposit</text>
+    <text x="18" y="347" font-size="10.8" font-weight="600" fill="#1E293B">• P4 (Owner):</text>
+    <text x="18" y="365" font-size="10.2" fill="#475569">  "Regulatory kechal"; accountability; peak overlap</text>
+    <text x="18" y="383" font-size="10.8" font-weight="600" fill="#1E293B">• P2 (Renter):</text>
+    <text x="18" y="401" font-size="10.2" fill="#475569">  Rickshaw fatigue; SKOOT failure; "great deal"</text>
+    <text x="18" y="419" font-size="10.8" font-weight="600" fill="#1E293B">• P3 (Passenger):</text>
+    <text x="18" y="437" font-size="10.8" fill="#475569">  Rejects reckless riders; "safety first"</text>
+    <rect x="10" y="508" width="270" height="214" rx="6" fill="#FFFFFF" stroke="#EDE9FE" stroke-width="1" filter="url(#shadow)"/>
+    <rect x="18" y="518" width="191" height="22" rx="4" fill="#EDE9FE"/>
     <text x="24" y="533" font-size="11" font-weight="700" fill="#5B21B6">5.3 Tri-Pillar Impact [8]</text>
-    <text x="18" y="558" font-size="11" font-weight="600" fill="#1E293B">• Economic Pillar (SDG 8.3)</text>
-    <text x="18" y="574" font-size="11" fill="#475569">  Commission-free peer earnings</text>
-    <text x="18" y="594" font-size="11" font-weight="600" fill="#1E293B">• Social Pillar (SDG 10.2, 11.2)</text>
-    <text x="18" y="610" font-size="11" fill="#475569">  Affordable youth community transit</text>
-    <text x="18" y="630" font-size="11" font-weight="600" fill="#1E293B">• Environmental Pillar (SDG 12.2)</text>
-    <text x="18" y="646" font-size="11" fill="#475569">  Vehicle utility maximization without</text>
-    <text x="18" y="662" font-size="11" fill="#475569">  additional fleet manufacturing</text>
+    <text x="18" y="556" font-size="10.8" font-weight="600" fill="#1E293B">• Economic Pillar (SDG 8.3)</text>
+    <text x="18" y="574" font-size="10.8" fill="#475569">  Commission-free peer earnings</text>
+    <text x="18" y="592" font-size="10.8" font-weight="600" fill="#1E293B">• Social Pillar (SDG 10.2, 11.2)</text>
+    <text x="18" y="610" font-size="10.8" fill="#475569">  Affordable youth community transit</text>
+    <text x="18" y="628" font-size="10.8" font-weight="600" fill="#1E293B">• Environmental Pillar (SDG 12.2)</text>
+    <text x="18" y="646" font-size="10.8" fill="#475569">  Vehicle utility maximization without</text>
+    <text x="18" y="664" font-size="10.8" fill="#475569">  additional fleet manufacturing</text>
   </g>
 
   <!-- Bottom Feedback Arrow -->
-  <path d="M 1482 830 L 1482 870 L 840 870 L 840 835" fill="none" stroke="#4F46E5" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow-purple)"/>
-  <rect x="1000" y="858" width="320" height="22" rx="4" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1"/>
-  <text x="1160" y="873" text-anchor="middle" font-size="10" font-weight="600" fill="#4338CA">Empirical qualitative feedback informing iterative mechanism refinement</text>
+  <path d="M 1475 830 L 1475 870 L 832 870 L 832 835" fill="none" stroke="#4F46E5" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow-purple)"/>
+  <rect x="973" y="858" width="360" height="22" rx="4" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="1153" y="873" text-anchor="middle" font-size="10" font-weight="600" fill="#4338CA">Empirical qualitative feedback informing iterative mechanism refinement</text>
 </svg>

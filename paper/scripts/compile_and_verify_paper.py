@@ -110,10 +110,15 @@ def verify_paper(title, sections):
 
     print("=" * 60)
     print(f"{'TOTAL ENTIRE SUBMISSION':35}: {total_words:3} words")
+    print(f"{'TARGET CEILING (Semantic)':35}: 760 words")
     print(f"{'CEILING (HCI International 2027)':35}: 800 words")
-    print(f"{'HEADROOM / BUFFER':35}: {800 - total_words:3} words")
+    print(f"{'HEADROOM / BUFFER (vs 800)':35}: {800 - total_words:3} words")
+    assert total_words < 760, f"TOTAL EXCEEDS 760 SEMANTIC TARGET: {total_words}"
     assert total_words < 800, f"TOTAL EXCEEDS 800 WORDS: {total_words}"
-    print("WORD COUNT AUDIT PASSED: STRICTLY UNDER 800 WORDS!")
+    raw_words = len(full_corpus.split())
+    print(f"{'RAW MARKDOWN WHITESPACE COUNT':35}: {raw_words:3} words")
+    assert raw_words < 800, f"RAW MARKDOWN EXCEEDS 800 WORDS: {raw_words}"
+    print("WORD COUNT AUDIT PASSED: STRICTLY UNDER 760 SEMANTIC & 800 RAW/HCII!")
     print("=" * 60)
     return total_words
 
@@ -176,13 +181,14 @@ def generate_docx(title, sections, out_docx_path):
     m_lines = sections["Methodology/Approach"].split('\n')
     m_body = []
     in_table = False
+    table_caption = "Table 1. Design mechanisms and SDG targets."
     table_rows = []
     fig1_caption = ""
 
     for l in m_lines:
         if l.startswith('Table 1.'):
             in_table = True
-            table_caption = l
+            table_caption = l.strip()
         elif in_table and l.startswith('|'):
             if not set(l.replace('|', '').strip()).issubset({'-', ':', ' '}):
                 cells = [c.strip() for c in l.split('|')[1:-1]]
@@ -199,7 +205,7 @@ def generate_docx(title, sections, out_docx_path):
     p_tab_cap = doc.add_paragraph()
     p_tab_cap.paragraph_format.space_before = Pt(6)
     p_tab_cap.paragraph_format.space_after = Pt(2)
-    tcap_run = p_tab_cap.add_run("Table 1. How OurRide design mechanisms connect to SDG targets.")
+    tcap_run = p_tab_cap.add_run(table_caption)
     tcap_run.font.name = 'Times New Roman'
     tcap_run.font.size = Pt(9.5)
     tcap_run.font.bold = True
